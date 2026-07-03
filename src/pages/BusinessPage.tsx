@@ -1,4 +1,4 @@
-import BusinessTemplate from "../templates/BusinessTemplate";
+import BusinessTemplate from "../components/templates/BusinessTemplate";
 import Stepper from "../components/molecules/Stepper";
 import SearchCard from "../components/organisms/SearchCard";
 
